@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Match card</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body style="background:#14213D"><main id="c" class="tv" style="width:min(100vw,75vh);aspect-ratio:3/4;margin:auto"></main><script type="module">
+import{shirt,h,KITS}from"./ui.js";import{unpack}from"./state.js";
+try{const d=unpack(location.hash.slice(1)),S=v=>String(v??"").slice(0,60),K=KITS[d.c]||KITS[0];document.title=S(d.k)+": "+(S(d.n)||S(d.t));const e=shirt({title:S(d.k),name:S(d.n),team:S(d.t),num:S(d.x),kit:K[1],ink:K[2]});e.append(h("p",{class:"side",style:{"margin-top":"3cqh"}},S(d.l)));c.append(h("div"),e,h("footer",{class:"hoarding",style:{"font-size":"5cqw"}},h("span",{},S(d.e)),h("span",{class:"sp",style:{"font-size":"6cqw"}},S(d.s))))}
+catch{c.append(h("p",{style:{color:"#fff",padding:"2rem"}},"This card link is broken. Ask for it to be sent again."))}
+</script></body></html>
